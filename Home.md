@@ -12,5 +12,7 @@ fixed in original master.
 ## About the merge of the fork repository and the original master
 1. git remote add upstream <original repo url>
 2. git pull upstream master
+***
+
 3. git push origin
 
