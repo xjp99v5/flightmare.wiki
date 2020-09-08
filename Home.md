@@ -33,5 +33,7 @@ There are two problems when start the gazebo.
 1. _catkin_pkg cannot find in python _
 [Solution](https://answers.ros.org/question/126471/cmake-failed-catkin_pkg/)
     * add the adr:/usr/lib/python2.7/dist-packages into ~/.bashrc
+    * if using method above, you may cannot open conda. Then you should _$ unset PYTHONPATH_ in your terminal.
+
 
 
